@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Lateania Wiki: player guide, tips, and controls</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="The Lateania player wiki: new-player guide, full controls reference, gear and trade economy tips, taming and mounts, Wildbound and Genesys systems, and region-by-region advice.">
+<meta name="description" content="The Lateania player wiki: new-player guide, full controls reference, gear and trade economy tips, taming and companions, Wildbound and Genesys systems, and region-by-region advice.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📖</text></svg>">
 <style>
   :root {
@@ -182,7 +182,7 @@
       <a href="#leveling">Classes &amp; leveling tips</a>
       <a href="#gear">Gear &amp; the economy</a>
       <a href="#trades">Trades &amp; crafting</a>
-      <a href="#taming">Taming, mounts &amp; strays</a>
+      <a href="#taming">Taming, companions &amp; strays</a>
       <a href="#genesys">Villagers &amp; wildlife</a>
       <a href="#regions">Region-by-region tips</a>
       <a href="#faq">FAQ</a>
@@ -224,7 +224,7 @@
         <tr><td class="strong"><span class="kbd">1</span>-<span class="kbd">9</span> <span class="kbd">0</span></td><td>Use the ability in that action-bar slot (0 is the 10th). Deeper rosters cast from the Abilities panel.</td></tr>
         <tr><td class="strong"><span class="kbd">Q</span></td><td>Quaff the best-fitting healing potion without leaving the view - built for mid-fight, so you never lose sight of the health bars.</td></tr>
         <tr><td class="strong"><span class="kbd">z</span></td><td>Flee the fight.</td></tr>
-        <tr><td class="strong"><span class="kbd">G</span></td><td>Mount or dismount a rideable companion. One step then strides several rooms (the best beasts skip 5). Combat puts you back on foot.</td></tr>
+        <tr><td class="strong"><span class="kbd">G</span></td><td>Feed your own companion, wherever you stand (unlike <span class="kbd">~</span>, it never courts a stray).</td></tr>
         <tr><td class="strong"><span class="kbd">~</span></td><td>Feed and tend your companion, from anywhere - no stable needed. If a wild adoptable creature shares the room and your own pet doesn't need care, this feeds it instead (see Villagers &amp; wildlife below).</td></tr>
         <tr><td class="strong"><span class="kbd">r</span></td><td>Speak the word of recall: free warp to Embergate's Town Square (out of combat). While standing over a corpse, releases to the temple instead.</td></tr>
         <tr><td class="strong"><span class="kbd">:</span> / <span class="kbd">/</span></td><td>Fix a personal waypoint here (free) / warp to it from anywhere (250 gold, out of combat). See Gear &amp; the economy below.</td></tr>
@@ -233,7 +233,7 @@
         <tr><td class="strong"><span class="kbd">y</span></td><td>Work a resource node here - chop, mine, fish, forage, or skin, whichever fits.</td></tr>
         <tr><td class="strong"><span class="kbd">u</span></td><td>Open the crafting panel where a craft station stands.</td></tr>
         <tr><td class="strong"><span class="kbd">o</span></td><td>Look at things in the room, or talk to a villager standing here - both live in the same Examine list.</td></tr>
-        <tr><td class="strong"><span class="kbd">m</span> / <span class="kbd">M</span></td><td>m opens the world atlas (pan around); M toggles the live walk-around field view on/off (off is a plain text MUD).</td></tr>
+        <tr><td class="strong"><span class="kbd">m</span> / <span class="kbd">M</span></td><td>m cycles the overhead field map, then the land map (every country and the roads between them), then closed; M toggles the live walk-around field view on/off (off is a plain text MUD).</td></tr>
         <tr><td class="strong"><span class="kbd">c</span> <span class="kbd">v</span> <span class="kbd">b</span> <span class="kbd">t</span></td><td>Character sheet, Abilities, Shop (where one stands), Inventory ("things").</td></tr>
         <tr><td class="strong"><span class="kbd">p</span></td><td>Open the Stable where one stands - buy a companion (Enter) or feed/tend the one you have (x).</td></tr>
         <tr><td class="strong"><span class="kbd">q</span></td><td>Open the Animal Taming panel where a tameable wild beast roams (Enter attempts the tame).</td></tr>
@@ -319,13 +319,13 @@
 <section class="sec" id="taming">
   <div class="wrap">
     <p class="sec-label">06 · Companions</p>
-    <h2 class="sec-title">Taming, mounts &amp; strays</h2>
+    <h2 class="sec-title">Taming, companions &amp; strays</h2>
     <p class="sec-sub">Three separate ways to end up with a companion, and they all stack.</p>
     <div class="table-wrap">
       <table class="reftable">
         <tr><th>Companion type</th><th>How you get one</th><th>Fights?</th><th>Slot</th></tr>
         <tr><td class="strong">Stable companion</td><td>Bought with gold at a capital Stable (<span class="kbd">p</span>)</td><td>Yes - splashes damage, levels with loyalty</td><td>Your main pet</td></tr>
-        <tr><td class="strong">Tamed wild beast</td><td>Tame a beast roaming Broceliande (<span class="kbd">q</span>), including 10 rideable mounts</td><td>Yes, same as a Stable companion</td><td>Your main pet (replaces a Stable companion if you have one)</td></tr>
+        <tr><td class="strong">Tamed wild beast</td><td>Tame a beast roaming Broceliande or Aelunor (<span class="kbd">q</span>)</td><td>Yes, same as a Stable companion</td><td>Your main pet; if you already have one, the new beast goes home to your kennel</td></tr>
         <tr><td class="strong">Stray</td><td>Feed an adoptable wild creature daily, five days running (<span class="kbd">~</span>)</td><td>No - a companion for the road, not the fight</td><td>Its own slot, on top of whichever pet you already keep</td></tr>
       </table>
     </div>
@@ -334,7 +334,7 @@
       <p><b>Feeding a downed pet always comes first.</b> If your main companion is hurt or knocked out, <span class="kbd">~</span> heals it before it ever tries to court a wild stray in the same room - you'll never lose progress on an emergency by accident.</p>
     </div>
     <div class="tip-grid">
-      <div class="tip"><b>Ten mounts, five wild and five mythical.</b><p>All rideable, striding 2 to 5 rooms per step. The mythical ones (up to the Aurora Worldserpent) sit at the very top of the taming ladder, gated up to level 100.</p></div>
+      <div class="tip"><b>Ten summit beasts, five wild and five mythical.</b><p>They launched as mounts with Wildbound; riding was retired in September 2026, and they are now simply the strongest companions you can tame, gated up to Animal Taming 100.</p></div>
       <div class="tip"><b>Miss a day of feeding a stray, and it resets.</b><p>The five-day streak has to be consecutive. Same-day re-feeding does nothing - come back tomorrow.</p></div>
       <div class="tip"><b>Cats and dogs are mostly near towns.</b><p>Adoptable creatures cluster around capitals, districts, and the housing close - places you'll naturally pass through daily anyway. The mythical ones wait at the far gateways instead.</p></div>
     </div>
@@ -365,14 +365,18 @@
     <div class="table-wrap">
       <table class="reftable">
         <tr><th>Region</th><th>Tier</th><th>Go there for</th></tr>
+        <tr><td class="strong">Wayfarer's Hollow</td><td><span class="region-tier t-safe">safe</span></td><td>Where new characters start: a practice dummy, a gathering glade and a tinker's hall. Press r for Embergate when you're done.</td></tr>
         <tr><td class="strong">Embergate &amp; the King's Road</td><td><span class="region-tier t-safe">safe</span></td><td>Your first shops, the recall fountain, and the easiest possible start.</td></tr>
         <tr><td class="strong">The Overworld &amp; Capitals</td><td><span class="region-tier t-wilds">wilds</span></td><td>Wandering between the four capitals, each with its own character and district.</td></tr>
         <tr><td class="strong">The living-dark arc (Catacombs, Thornwood, Caverns)</td><td><span class="region-tier t-endgame">endgame</span></td><td>The first proof the capitals aren't as safe as they look - and the Archdemon waiting at the end.</td></tr>
         <tr><td class="strong">The Frontier</td><td><span class="region-tier t-brutal">brutal</span></td><td>The main leveling arc from here on - twenty zones, ending at the King Who Was Promised Nothing.</td></tr>
         <tr><td class="strong">The Sundered Reaches</td><td><span class="region-tier t-brutal">brutal</span></td><td>A second continent that starts where the Frontier ends and climbs past it.</td></tr>
-        <tr><td class="strong">Kaelmyr, the Ashen Reach</td><td><span class="region-tier t-endgame">endgame</span></td><td>The deepest, hardest ground on the mainland.</td></tr>
+        <tr><td class="strong">Kaelmyr, the Ashen Reach</td><td><span class="region-tier t-endgame">endgame</span></td><td>The end of the crowned road: Kaethyr the Unquenched and his Ascendant form, the last bosses the road asks you to beat.</td></tr>
         <tr><td class="strong">The Sunderlakes</td><td><span class="region-tier t-peaceful">peaceful</span></td><td>Fishing, foraging, and a rest from combat - forty fish species across fourteen zones.</td></tr>
-        <tr><td class="strong">Broceliande, the Greenwood</td><td><span class="region-tier t-moderate">moderate</span></td><td>Taming - every wild beast and mount in the game roams here, small to mythical.</td></tr>
+        <tr><td class="strong">Broceliande, the Greenwood</td><td><span class="region-tier t-moderate">moderate</span></td><td>Taming - sixty wild beasts roam here, small to mythical.</td></tr>
+        <tr><td class="strong">Aelunor, the Faewood</td><td><span class="region-tier t-moderate">moderate</span></td><td>Twelve glades of elves and fae off the Amber Savanna; foes roll a rarity, and five fae companions can be tamed. Silvael, its city, is a safe base.</td></tr>
+        <tr><td class="strong">Thornveil Falls</td><td><span class="region-tier t-endgame">endgame</span></td><td>An alternative to grinding Kaelmyr on the way to the cap, past Broceliande's World-Oak Crown, with twenty-four signature finds.</td></tr>
+        <tr><td class="strong">The Wildbound Waste</td><td><span class="region-tier t-brutal">pvp</span></td><td>The only place other players can attack you. Three biomes past the Sand-Wyrm's Maw, with a small safe gate town for each.</td></tr>
         <tr><td class="strong">The Shattered Archipelago</td><td><span class="region-tier t-deadly">deadly</span></td><td>The single deadliest ground in Lateania, reachable only by waystone. Go prepared.</td></tr>
       </table>
     </div>
@@ -388,10 +392,10 @@
       <dd>Press <span class="kbd">~</span> to feed and revive it - it works anywhere now, not just at a Stable.</dd>
       <dt>I'm gearing up but everything the shop sells feels weak. Am I missing something?</dt>
       <dd>That's by design - shops cap at Epic. Head into the Frontier (or craft) for anything Legendary.</dd>
-      <dt>How do I get a mount?</dt>
-      <dd>Tame one of the ten rideable beasts roaming Broceliande (<span class="kbd">q</span> where one stands), then <span class="kbd">G</span> to saddle up.</dd>
-      <dt>Can I have a mount and a fighting pet at the same time?</dt>
-      <dd>A mount is whichever tamed/Stable companion you currently keep, so riding and fighting share that one slot. A stray (see Taming above) is separate and rides along regardless.</dd>
+      <dt>Can I still ride a mount?</dt>
+      <dd>No. Riding was retired in September 2026. The ten Wildbound beasts are still tameable and are the strongest companions in the game.</dd>
+      <dt>What happens to my old companion when I tame a new one?</dt>
+      <dd>It goes home to your kennel rather than being lost. A stray (see Taming above) is separate and comes along regardless.</dd>
       <dt>How do I stop walking all the way back to town to heal up?</dt>
       <dd>Fix a waypoint (<span class="kbd">:</span>) before heading somewhere deep, then warp back to it (<span class="kbd">/</span>) whenever you need to.</dd>
       <dt>What do the different colours in the room and panels mean?</dt>
