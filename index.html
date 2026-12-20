@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Lateania: a living world inside your terminal</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Lateania: an 8,500-room fantasy MUD living inside late.sh, an SSH terminal clubhouse. 17 classes, 100 levels, 14 lands, 60 tameable beasts, full crafting economy. No client, no download, just ssh late.sh.">
+<meta name="description" content="Lateania: an 11,000-room fantasy MUD living inside late.sh, an SSH terminal clubhouse. 17 classes, 100 levels, 19 lands, 65 tameable beasts, quests, PvP and a full crafting economy. No client, no download, just ssh late.sh.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚔️</text></svg>">
 <style>
   :root {
@@ -189,7 +189,7 @@
       <a href="#lands">Lands</a>
       <a href="#skills">Trades</a>
       <a href="#taming">Taming</a>
-      <a href="#wildbound">Wildbound</a>
+      <a href="#new">What's new</a>
       <a href="#play">Play now</a>
       <a href="wiki.html">Wiki ↗</a>
     </div>
@@ -203,18 +203,18 @@
     <p class="hero-eyebrow">a door game on late.sh</p>
     <p class="hero-sub">
       A full <b>fantasy MUD</b> living inside your terminal, no client, no launcher, no download.
-      Just a text stream over SSH, and underneath it: <b>8,555 rooms</b> across fourteen lands,
+      Just a text stream over SSH, and underneath it: <b>11,112 rooms</b> across nineteen lands,
       seventeen classes with a hundred levels of skills apiece, a real gather-and-craft economy,
-      and sixty beasts to tame, ten of which you can <b>ride</b>.
+      sixty-five beasts to tame, a quest line that walks you in, and a <b>PvP</b> continent for when you want a real fight.
     </p>
 
     <div class="stat-strip">
-      <div class="stat"><b>8,555</b><span>rooms explored</span></div>
+      <div class="stat"><b>11,112</b><span>rooms</span></div>
       <div class="stat"><b>17</b><span>classes</span></div>
       <div class="stat"><b>100</b><span>levels</span></div>
-      <div class="stat"><b>14</b><span>lands</span></div>
-      <div class="stat"><b>60</b><span>tameable beasts</span></div>
-      <div class="stat"><b>139</b><span>named bosses</span></div>
+      <div class="stat"><b>19</b><span>lands</span></div>
+      <div class="stat"><b>65</b><span>tameable beasts</span></div>
+      <div class="stat"><b>160+</b><span>named bosses</span></div>
     </div>
 
     <div class="ssh-block">
@@ -250,20 +250,25 @@
         </p>
         <p style="color:var(--dim);font-size:1.02rem;">
           Designed and built by <b style="color:var(--text);">Tony Hosaroygard</b>, it has been growing
-          for months: the living world arc, four capitals, a procedurally-built Frontier of twenty zones,
-          three whole endgame continents, a full crafting economy, taming and mounts, and most recently
-          <b style="color:var(--amber-g);">Wildbound</b>, the expansion that pushed the level cap to 100.
+          for months: the living world arc, four capitals and the elven city of Silvael, a procedurally-built
+          Frontier of twenty zones, three endgame continents and a shattered archipelago, a full crafting
+          economy, taming, <b style="color:var(--amber-g);">Wildbound</b> (the expansion that pushed the level
+          cap to 100), and since then a PvP continent, a proper new-player tutorial and quest line, and
+          two new woods to get lost in.
           It gets built because it's fun to build, one late night at a time.
         </p>
       </div>
       <div class="table-wrap" style="padding:1.3rem 1.5rem;">
         <p style="font-family:ui-monospace,monospace;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--purple-g);margin:0 0 0.9rem;">at a glance</p>
         <ul class="feature-list">
-          <li><span class="fico">🌍</span><span><b>8,555 rooms</b>, from the King's Road out to three procedurally-carved endgame continents and a shattered archipelago.</span></li>
-          <li><span class="fico">🗡️</span><span><b>5,056 monster spawns</b>, <b>139 named bosses</b>, each with real drop tables.</span></li>
+          <li><span class="fico">🌍</span><span><b>11,112 rooms</b>, from the King's Road out to three procedurally-carved endgame continents and a shattered archipelago.</span></li>
+          <li><span class="fico">🗡️</span><span><b>160-plus named bosses</b>, each with real drop tables, and a crowned road of fourteen of them from level 12 to 80.</span></li>
+          <li><span class="fico">📜</span><span>A tutorial, a starter quest chain, the Long Road journal, and bounty boards in every capital.</span></li>
+          <li><span class="fico">⚔️</span><span>The Wildbound Waste: Lateania's one PvP continent, with its own titles and leaderboard.</span></li>
           <li><span class="fico">🧭</span><span>A live minimap and walk-around field view: every drawn line is a road you can actually walk.</span></li>
           <li><span class="fico">⌨️</span><span>Keyboard, mouse, or hybrid: pick your control style, everything is clickable either way.</span></li>
           <li><span class="fico">🏡</span><span>Player housing, from a wattle hut to a wizard's tower.</span></li>
+          <li><span class="fico">📱</span><span>Up to five characters per account, and a layout that works on a phone.</span></li>
         </ul>
       </div>
     </div>
@@ -282,7 +287,7 @@
     </p>
     <div class="card-grid">
 
-      <div class="card"><div class="card-ico">⚔️</div><p class="card-name">Warrior</p><span class="card-tag">Rage</span><p class="card-desc">Frontline bulwark, trades blows and outlasts. <b>Unbreakable</b>: the first killing blow each fight is survived at 1 HP instead of falling.</p></div>
+      <div class="card"><div class="card-ico">⚔️</div><p class="card-name">Warrior</p><span class="card-tag">Rage</span><p class="card-desc">Frontline bulwark, trades blows and outlasts. <b>Unbreakable</b>: the first killing blow each life is survived at 1 HP instead of falling.</p></div>
 
       <div class="card"><div class="card-ico">🔮</div><p class="card-name">Mage</p><span class="card-tag">Mana</span><p class="card-desc">Glass-cannon spellcaster, immense burst, fragile frame. <b>Arcane Mastery</b>: every offensive spell strikes for extra arcane damage.</p></div>
 
@@ -306,7 +311,7 @@
 
       <div class="card"><div class="card-ico">🪓</div><p class="card-name">Berserker</p><span class="card-tag">Rage</span><p class="card-desc">Reckless juggernaut, hits hardest as death draws near. <b>Frenzy</b>: the closer you are to death, the harder your blows land.</p></div>
 
-      <div class="card"><div class="card-ico">🐺</div><p class="card-name">Beastlord</p><span class="card-tag">Spirit</span><p class="card-desc">Beast-tamer warlord, fights beside an empowered companion. <b>Pack Bond</b>: your bond makes your companion hit harder and act more.</p></div>
+      <div class="card"><div class="card-ico">🐺</div><p class="card-name">Beastlord</p><span class="card-tag">Spirit</span><p class="card-desc">Beast-tamer warlord, fights beside an empowered companion. <b>Pack Bond</b>: your bond makes your companion hit harder, take more punishment, and use its skills more often.</p></div>
 
       <div class="card"><div class="card-ico">🎻</div><p class="card-name">Skald</p><span class="card-tag">Tempo</span><p class="card-desc">Norse battle-singer, war-chants that quicken and embolden. <b>War-Chant</b>: your Tempo returns faster than any other resource.</p></div>
 
@@ -314,7 +319,7 @@
 
       <div class="card"><div class="card-ico">🌾</div><p class="card-name">Valewalker</p><span class="card-tag">Focus</span><p class="card-desc">Scythe-warrior of the wild, sustained melee, mends on the cut. <b>Reaping Harvest</b>: each melee strike you land mends a little of your own hurt.</p></div>
 
-      <div class="card"><div class="card-ico">👻</div><p class="card-name">Spiritmaster</p><span class="card-tag">Souls</span><p class="card-desc">Spirit-binder, shadow curses that fester and feed you. <b>Spirit Siphon</b>: the dead and dying feed your bound spirits back to you.</p></div>
+      <div class="card"><div class="card-ico">👻</div><p class="card-name">Spiritmaster</p><span class="card-tag">Souls</span><p class="card-desc">Spirit-binder, shadow curses that fester and feed you. <b>Spirit Siphon</b>: every foe you slay yields its spirit, restoring health and Souls.</p></div>
 
     </div>
   </div>
@@ -323,13 +328,15 @@
 <section class="sec" id="lands">
   <div class="wrap">
     <p class="sec-label">02 · The world</p>
-    <h2 class="sec-title">Fourteen lands, from the King's Road to the world's edge</h2>
+    <h2 class="sec-title">Nineteen lands, from the King's Road to the world's edge</h2>
     <p class="sec-sub">
       Every region is hand-authored or procedurally carved with its own identity: mazes where the
       story calls for a maze, sparse organic caverns where it calls for something wilder. Nothing here
       is a flat grid of samey rooms; the world is built to feel walked, not generated.
     </p>
     <div class="card-grid wide">
+
+      <div class="card"><div class="card-ico">🎓</div><p class="card-name">Wayfarer's Hollow</p><span class="region-tier t-safe">safe / tutorial</span><p class="card-desc">Where every new character wakes up: five rooms with a training dummy, a gathering glade and a tinker's hall to learn the ropes. Press r when you're ready for Embergate.</p></div>
 
       <div class="card"><div class="card-ico">🏰</div><p class="card-name">Embergate &amp; the King's Road</p><span class="region-tier t-safe">safe / low</span><p class="card-desc">Home. The starting square, its guildhall, baths, and shrine garden, and the road that leads everywhere else.</p></div>
 
@@ -349,15 +356,23 @@
 
       <div class="card"><div class="card-ico">🌑</div><p class="card-name">The Sundered Reaches</p><span class="region-tier t-brutal">brutal</span><p class="card-desc">A drowned second continent through the Matlatesh sea-gate, riding the Frontier's own brutal curve and climbing past it by its end.</p></div>
 
-      <div class="card"><div class="card-ico">🌋</div><p class="card-name">Kaelmyr, the Ashen Reach</p><span class="region-tier t-endgame">endgame</span><p class="card-desc">A third continent of maze and caldera through the Yssgar ash-gate, the deepest, hardest ground in Lateania.</p></div>
+      <div class="card"><div class="card-ico">🌋</div><p class="card-name">Kaelmyr, the Ashen Reach</p><span class="region-tier t-endgame">endgame</span><p class="card-desc">A third continent of maze and caldera through the Yssgar ash-gate, the end of the crowned road, where Kaethyr the Unquenched and his Ascendant form wait at the wound.</p></div>
 
       <div class="card"><div class="card-ico">🎣</div><p class="card-name">The Sunderlakes</p><span class="region-tier t-peaceful">peaceful / fishing</span><p class="card-desc">A gentle water country off the Melvanala lake, built for fishing and foraging rather than fighting for your life.</p></div>
 
-      <div class="card"><div class="card-ico">🦌</div><p class="card-name">Broceliande, the Greenwood</p><span class="region-tier t-moderate">moderate / taming</span><p class="card-desc">A moderate green continent off the Verdant Highlands: home to every tameable beast in the game, wild mount to mythical wyvern.</p></div>
+      <div class="card"><div class="card-ico">🦌</div><p class="card-name">Broceliande, the Greenwood</p><span class="region-tier t-moderate">moderate / taming</span><p class="card-desc">A moderate green continent off the Verdant Highlands: home to sixty of the game's tameable beasts, from a Greenwood Hare to the Aurora Worldserpent.</p></div>
+
+      <div class="card"><div class="card-ico">🧝</div><p class="card-name">Aelunor, the Faewood</p><span class="region-tier t-moderate">moderate / taming</span><p class="card-desc">Twelve organic glades off the Amber Savanna, thick with elves, druids and court fae. Foes roll a rarity from Uncommon to Legendary, and five fae companions can be tamed here.</p></div>
+
+      <div class="card"><div class="card-ico">✨</div><p class="card-name">Silvael</p><span class="region-tier t-safe">safe / city</span><p class="card-desc">The Faewood's own city: eight starlit rooms with a market, a moonwell, a druids' circle and a beastkeeper.</p></div>
+
+      <div class="card"><div class="card-ico">💧</div><p class="card-name">Thornveil Falls</p><span class="region-tier t-endgame">endgame</span><p class="card-desc">A hidden second wood past the World-Oak Crown: twelve mist-wrapped maze zones down a chain of waterfalls, a real alternative to grinding Kaelmyr, with twenty-four signature finds.</p></div>
+
+      <div class="card"><div class="card-ico">⚔️</div><p class="card-name">The Wildbound Waste</p><span class="region-tier t-brutal">pvp</span><p class="card-desc">The one place players can fight each other: three biomes past the Sand-Wyrm's Maw, three small gate towns to catch your breath, an apex boss at the end of each, and reaver titles for the ones who keep winning.</p></div>
 
       <div class="card"><div class="card-ico">🌀</div><p class="card-name">Portal Villages</p><span class="region-tier t-safe">safe</span><p class="card-desc">Small safe waypoints that open onto the Archipelago, a foothold before the deadliest ground in the world.</p></div>
 
-      <div class="card"><div class="card-ico">🏝️</div><p class="card-name">The Shattered Archipelago</p><span class="region-tier t-deadly">deadly</span><p class="card-desc">Islands scattered past the portals, reached by no road at all, the single deadliest ground Lateania has to offer.</p></div>
+      <div class="card"><div class="card-ico">🏝️</div><p class="card-name">The Shattered Archipelago</p><span class="region-tier t-deadly">deadly</span><p class="card-desc">Islands scattered past the portals, reached by no road at all: levels 80 to 100, the best gear in the game, and the single deadliest ground Lateania has to offer.</p></div>
 
     </div>
   </div>
@@ -397,72 +412,95 @@
 <section class="sec" id="taming">
   <div class="wrap">
     <p class="sec-label">04 · Companions</p>
-    <h2 class="sec-title">Sixty beasts to tame, ten built to ride</h2>
+    <h2 class="sec-title">Sixty-five beasts to tame, and a companion at your heel</h2>
     <p class="sec-sub">
-      Every tameable beast in Lateania roams the deep Greenwood of Broceliande, arranged small-to-large
-      across the full taming ladder, from a quick brown Greenwood Hare at the eaves to the Scion of the
-      World-Oak in its deepest heart. Ten of them, the strongest of the roster, can be ridden.
+      Sixty tameable beasts roam the deep Greenwood of Broceliande, arranged small-to-large across the
+      full taming ladder, from a quick brown Greenwood Hare at the eaves to the Aurora Worldserpent at
+      the top. Five more, fae companions with their own skills, live in Aelunor. Press <b style="color:var(--text);">q</b>
+      where a beast roams to see your odds, and Animal Taming trains with every tame and every kill you make
+      with a companion at your side. Companions level up and fire their skills on their own; spares wait in
+      your kennel. The ten strongest:
     </p>
     <div class="table-wrap">
       <table class="skilltable">
-        <tr><th>Mount</th><th>Kind</th><th>Tame gate</th><th>Stride</th></tr>
-        <tr><td class="strong">Duskmane Palfrey</td><td>wild</td><td>55</td><td>2 rooms / step</td></tr>
-        <tr><td class="strong">Greatantler Elk</td><td>wild</td><td>60</td><td>2 rooms / step</td></tr>
-        <tr><td class="strong">Snowcrest Ram</td><td>wild</td><td>65</td><td>3 rooms / step</td></tr>
-        <tr><td class="strong">Fenland Strider</td><td>wild</td><td>70</td><td>3 rooms / step</td></tr>
-        <tr><td class="strong">Direhorn Stag</td><td>wild</td><td>75</td><td>3 rooms / step</td></tr>
-        <tr><td class="strong">Moonlit Unicorn</td><td>mythical</td><td>80</td><td>4 rooms / step</td></tr>
-        <tr><td class="strong">Stormfeather Hippogriff</td><td>mythical</td><td>85</td><td>4 rooms / step</td></tr>
-        <tr><td class="strong">Emberwing Griffin</td><td>mythical</td><td>90</td><td>4 rooms / step</td></tr>
-        <tr><td class="strong">Verdant Wyvern</td><td>mythical</td><td>95</td><td>5 rooms / step</td></tr>
-        <tr><td class="strong">Aurora Worldserpent</td><td>mythical</td><td>100</td><td>5 rooms / step</td></tr>
+        <tr><th>Beast</th><th>Kind</th><th>Tame gate</th></tr>
+        <tr><td class="strong">Duskmane Palfrey</td><td>wild</td><td>55</td></tr>
+        <tr><td class="strong">Greatantler Elk</td><td>wild</td><td>60</td></tr>
+        <tr><td class="strong">Snowcrest Ram</td><td>wild</td><td>65</td></tr>
+        <tr><td class="strong">Fenland Strider</td><td>wild</td><td>70</td></tr>
+        <tr><td class="strong">Direhorn Stag</td><td>wild</td><td>75</td></tr>
+        <tr><td class="strong">Moonlit Unicorn</td><td>mythical</td><td>80</td></tr>
+        <tr><td class="strong">Stormfeather Hippogriff</td><td>mythical</td><td>85</td></tr>
+        <tr><td class="strong">Emberwing Griffin</td><td>mythical</td><td>90</td></tr>
+        <tr><td class="strong">Verdant Wyvern</td><td>mythical</td><td>95</td></tr>
+        <tr><td class="strong">Aurora Worldserpent</td><td>mythical</td><td>100</td></tr>
       </table>
     </div>
     <p style="color:var(--dim);font-size:0.92rem;margin-top:1rem;">
-      Swing into the saddle and every step covers ground, up to five rooms at once at the top of the
-      ladder, until you hit a wall, a gateway that wants your say-so, or a fight, which puts you straight
-      back on your feet.
+      These ten arrived with Wildbound as rideable mounts. Riding was retired in September 2026, so
+      today they are simply the strongest companions you can tame. Feed yours with <b style="color:var(--text);">~</b> or
+      <b style="color:var(--text);">G</b> wherever you are.
     </p>
   </div>
 </section>
 
 <section class="sec" id="wildbound">
   <div class="wrap">
-    <p class="sec-label">05 · The latest expansion</p>
+    <p class="sec-label">05 · The level-100 expansion · August 2026</p>
     <h2 class="sec-title">Wildbound: the mounted expansion</h2>
     <div class="banner-wrap"><img src="wildbound-banner.png" alt="Lateania: Wildbound, the mounted expansion"></div>
     <p class="sec-sub">
       Lateania's biggest single update: the level cap doubled, the trades grew a sixth tier, taming got
-      its rideable summit, and the world's oldest map bug: phantom corridors that looked walkable but
+      its summit, and the world's oldest map bug: phantom corridors that looked walkable but
       weren't. It finally got its iron rule: <b style="color:var(--text);">a drawn line always means a road.</b>
     </p>
     <ul class="feature-list">
       <li><span class="fico">📈</span><span><b>Level cap 50 → 100.</b> All seventeen classes gained ten new abilities apiece across the new levels (170 in all), each capped off with a level-100 capstone: <i>Worldbreaker, Supernova, Divine Reckoning, Killing Silence, Skyfall Arrow, Nature's Wrath, Harvest of Souls, Finale, Fist of Transcendence, Final Crusade, Oblivion Pact, Ragnarok Blow, Apex Strike, Songs End, Master Glyph, Vale's Verdict,</i> and <i>Soulstorm.</i></span></li>
       <li><span class="fico">⚒️</span><span><b>A sixth trade tier.</b> Every gathering and crafting skill now climbs to 100, ending in legendary-rarity gear gathered and forged from the far lands.</span></li>
-      <li><span class="fico">🐎</span><span><b>Rideable mounts.</b> Ten new beasts across the doubled taming ladder, five wild and five mythical, every one saddle-ready.</span></li>
+      <li><span class="fico">🐎</span><span><b>Ten summit beasts.</b> Five wild and five mythical across the doubled taming ladder. They launched as mounts; riding was retired in September and they stayed on as the strongest companions in the game.</span></li>
       <li><span class="fico">🗺️</span><span><b>The phantom-corridor fix.</b> The minimap used to draw a line wherever an exit existed, even when the world's folds put the real destination somewhere else. Every one of the world's ~154,000 map connectors was swept and verified: 495 phantoms found and fixed, zero left.</span></li>
-      <li><span class="fico">📊</span><span><b>An honest difficulty gradient.</b> Doubling the cap could have left every endgame foe reading as a flat "level 100." Instead the whole Frontier → Reaches → Kaelmyr arc now climbs in a real, legible curve from the low 60s to the true summit.</span></li>
+      <li><span class="fico">📊</span><span><b>An honest difficulty gradient.</b> Doubling the cap could have left every endgame foe reading as a flat "level 100." Instead the whole Frontier → Reaches → Kaelmyr arc now climbs in a real, legible curve: the King at 55, Yssgar at 65, Kaethyr Ascendant at 80, and only the Archipelago reaching 100.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="new">
+  <div class="wrap">
+    <p class="sec-label">06 · Since Wildbound</p>
+    <h2 class="sec-title">What's new in Lateania</h2>
+    <p class="sec-sub">Wildbound was the big one, but the world kept growing through the back half of 2026.</p>
+    <ul class="feature-list">
+      <li><span class="fico">🎓</span><span><b>A proper start.</b> New characters begin in Wayfarer's Hollow, then a five-step starter chain walks them to Embergate and their first boss. The journal (<b>j</b>) tracks the Long Road, the nine-boss spine of the game, and can point your map at any quest target.</span></li>
+      <li><span class="fico">⚔️</span><span><b>PvP in the Wildbound Waste.</b> Lock onto another adventurer on contested ground, take a cut of their gold when you win, and climb the reaver titles from Blooded to Deathless Sovereign of the Waste.</span></li>
+      <li><span class="fico">🧝</span><span><b>Aelunor and Silvael.</b> A twelve-glade faewood with its own elven city and five new fae companions.</span></li>
+      <li><span class="fico">💧</span><span><b>Thornveil Falls.</b> Twelve waterfall zones past the World-Oak Crown, added because the last stretch to the cap was all Kaelmyr.</span></li>
+      <li><span class="fico">🏝️</span><span><b>A rebuilt Archipelago.</b> A fixed power curve and two hundred items of its own, the only gear past Kaelmyr's tier.</span></li>
+      <li><span class="fico">🎲</span><span><b>Combat rebalance.</b> Ability scores are rolled 4d6-drop-lowest at character creation and every one of them matters. Each zone has its own resistances and weaknesses, every ability names its damage school, and alchemists brew weapon oils to match.</span></li>
+      <li><span class="fico">🧭</span><span><b>Getting around.</b> Waystones (<b>i</b>) give fast travel to every gate you have already reached, and <b>m</b> cycles between the overhead field map and the land map.</span></li>
+      <li><span class="fico">🏆</span><span><b>Leaderboards</b> (<b>!</b>) for level, with paragon levels counted past 100, and for PvP.</span></li>
+      <li><span class="fico">📱</span><span><b>Quality of life.</b> Up to five characters per account, a phone layout, a reorderable ability bar, full-screen shop and inventory, and a kennel for the companions you are not walking with.</span></li>
     </ul>
   </div>
 </section>
 
 <section class="sec" id="play">
   <div class="wrap">
-    <p class="sec-label">06 · Get in the world</p>
+    <p class="sec-label">07 · Get in the world</p>
     <h2 class="sec-title">No client. No download. Just SSH.</h2>
     <div class="two-col">
       <ol class="steps">
         <li><b>Open a terminal.</b><br><span>macOS, Linux, or Windows: anything with an SSH client, which is to say almost anything.</span></li>
         <li><b>Connect.</b><br><span><code>ssh late.sh</code>: no account creation up front, no install, no port-forwarding.</span></li>
         <li><b>Pick your interaction mode.</b><br><span>Keyboard (mouse fully off, so native terminal copy/paste just works), Mouse (click everything, Discord-like), or Hybrid, asked once on first login, changeable anytime in Settings.</span></li>
-        <li><b>Find the Games hub, choose Lateania.</b><br><span>Roll a class, name your character, and step out of Embergate onto the King's Road.</span></li>
+        <li><b>Find the Games hub, choose Lateania.</b><br><span>Pick a class, roll your ability scores, and name your character. You start in Wayfarer's Hollow; press <code>r</code> to head for Embergate whenever you're ready.</span></li>
       </ol>
       <div class="table-wrap" style="padding:1.3rem 1.5rem;">
         <p style="font-family:ui-monospace,monospace;font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--purple-g);margin:0 0 0.9rem;">while you play</p>
         <ul class="feature-list">
-          <li><span class="fico">🧭</span><span>Press <b>m</b> for the world atlas, or toggle the live walk-around field view for a real sense of place.</span></li>
+          <li><span class="fico">🧭</span><span>Press <b>m</b> to cycle the overhead map and the land map, and <b>M</b> to switch the live walk-around field view on or off.</span></li>
           <li><span class="fico">🧪</span><span><b>Q</b> quaffs the right potion mid-fight without breaking your view of the battle.</span></li>
-          <li><span class="fico">🐎</span><span><b>G</b> swings you into the saddle the moment you've tamed something worth riding.</span></li>
+          <li><span class="fico">🐾</span><span><b>q</b> opens taming where a beast roams; <b>G</b> or <b>~</b> feeds your companion anywhere.</span></li>
+          <li><span class="fico">📜</span><span><b>j</b> opens your journal, <b>i</b> the waystones, <b>!</b> the leaderboards.</span></li>
           <li><span class="fico">🖱️</span><span>Everything on screen is click-through in Mouse or Hybrid mode: the action bar, the map, targets, menus.</span></li>
         </ul>
       </div>
